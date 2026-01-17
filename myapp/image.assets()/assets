@@ -1,0 +1,16 @@
+project/
+ ├─ assets/
+ │   ├─ slider1.jpg
+ │   ├─ slider2.jpg
+ │   ├─ slider3.jpg
+ │   ├─ bp.jpg
+ │   ├─ ecg.jpg
+ │   ├─ oxygen.jpg
+ │   ├─ wheelchair.jpg
+ │   ├─ para.jpg
+ │   ├─ amox.jpg
+ │   ├─ syrup.jpg
+ │   ├─ insulin.jpg
+ └─ lib/
+     └─ main.dart
+
